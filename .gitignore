@@ -1,2 +1,14 @@
-results/ass09_copy/
+# dataset + model
 *.pkl
+*.pt
+*.bin
+*.ckpt
+
+# folders nặng
+results/ass09_copy/
+data/
+checkpoints/
+
+# system
+__pycache__/
+*.pyc
